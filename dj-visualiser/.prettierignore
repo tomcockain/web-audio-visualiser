@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Vite build & cache outputs
+dist
+dist-ssr
+.vite
+*.local
+
+# SST (v2 & Ion/v3) build & state folders
+.sst
+.open-next
+cdk.out
+
+# Lockfiles
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Environment & logs
+.env*
+*.log
